@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Century Sound">
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="#232326"/>
+  <rect x="28" y="28" width="456" height="456" rx="90" fill="none" stroke="#EBEBEB" stroke-width="6" opacity="0.5"/>
+  <text x="256" y="330" font-family="Arial, Helvetica, sans-serif" font-size="280" font-weight="bold" fill="#EBEBEB" text-anchor="middle">C</text>
+</svg>

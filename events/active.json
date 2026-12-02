@@ -1,0 +1,39 @@
+{
+  "slug": "century-sound-alappuzha",
+  "name": "Century Sound",
+  "shortName": "Century Sound",
+  "descriptor": "Catering & Events",
+  "address": "Century Sounds, Vadackal Beach Road, Vadackal, Alappuzha, Keralam 688002",
+  "area": "Vadackal",
+  "city": "Alappuzha",
+  "district": "Alappuzha",
+  "region": "Kerala",
+  "postalCode": "688002",
+  "geo": {
+    "lat": 9.4717523,
+    "lng": 76.3237154
+  },
+  "mapsLink": "https://maps.google.com/?cid=2454923446821764480",
+  "phone": "+91 70122 42032",
+  "whatsapp": "917012242032",
+  "hours": "Open 24 hours \u00b7 all days",
+  "opens": "00:00",
+  "closes": "23:59",
+  "rating": 5,
+  "reviewCount": 16,
+  "reviews": [
+    {
+      "name": "Sreesanth Sabu",
+      "rating": 5,
+      "quote": "nlla quality sounds and service ondrnu bro"
+    }
+  ],
+  "gallery": [
+    "gallery/01.webp",
+    "gallery/02.webp",
+    "gallery/03.webp",
+    "gallery/04.webp",
+    "gallery/d01.webp"
+  ],
+  "url": "https://century-sound-alappuzha.vercel.app"
+}
